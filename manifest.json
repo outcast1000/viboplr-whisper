@@ -68,7 +68,8 @@
         {
           "name": "sync_lyrics",
           "readOnly": false,
-          "description": "Time a library song's plain lyrics from its audio and save them as synced lyrics. Takes tens of seconds per song. Returns status saved / low-confidence / skipped / failed with a reason.",
+          "long": true,
+          "description": "Time a library song's plain lyrics from its audio and save them as synced lyrics. Takes from tens of seconds to several minutes per song, depending on the machine. Returns status saved / low-confidence / skipped / failed with a reason.",
           "inputSchema": {
             "type": "object",
             "properties": {
@@ -81,6 +82,7 @@
         {
           "name": "transcribe",
           "readOnly": false,
+          "long": true,
           "description": "Transcribe a library track that has no lyrics (a video, a talk) from its audio, as a draft of synced lyrics (a video's subtitles) for the user to review and save in the app. Only when the user asked for a transcript or subtitles. Takes about as long as Whisper needs for the whole file (minutes for a long video). Returns status draft / skipped / failed with a reason; draft means nothing is saved until the user approves it.",
           "inputSchema": {
             "type": "object",
