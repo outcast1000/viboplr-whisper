@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- An assistant's **sync_lyrics** and **transcribe** calls no longer time out on long songs. Both are declared as long-running tools, so a Vibo with long-tool support runs them as a background job and the assistant checks back for the result. Older Vibo versions ignore the flag and behave as before.
+
 ## 0.3.0
 
 Needs Vibo 1.0.124 or later.

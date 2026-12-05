@@ -1,7 +1,7 @@
 {
   "id": "whisper",
   "name": "Whisper Lyrics Sync",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "Vibo",
   "description": "Gives tracks synced lyrics by listening to them with Whisper: times a song's plain lyrics, re-times synced ones that are off, or transcribes what it hears (talks, videos, songs without lyrics). You check every result in the lyrics editor before it's saved. Local files only.",
   "minAppVersion": "1.0.124",
